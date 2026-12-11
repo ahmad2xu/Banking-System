@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>BankView</class>
+ <widget class="QMainWindow" name="BankView">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>500</width>
+    <height>650</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Banking System</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="mainLayout">
+
+    <item>
+     <widget class="QLabel" name="title">
+      <property name="text">
+       <string>Banking Management System</string>
+      </property>
+     </widget>
+    </item>
+
+    <item>
+     <widget class="QWidget" name="loginPanel">
+      <layout class="QVBoxLayout" name="loginPanelLayout">
+
+       <item>
+        <widget class="QLabel" name="nameLabel">
+         <property name="text">
+          <string>Account name</string>
+         </property>
+        </widget>
+       </item>
+
+       <item>
+        <widget class="QLineEdit" name="nameInput"/>
+       </item>
+
+       <item>
+        <widget class="QLabel" name="passwordLabel">
+         <property name="text">
+          <string>Password</string>
+         </property>
+        </widget>
+       </item>
+
+       <item>
+        <widget class="QLineEdit" name="passwordInput">
+         <property name="echoMode">
+          <enum>QLineEdit::Password</enum>
+         </property>
+        </widget>
+       </item>
+
+       <item>
+        <widget class="QPushButton" name="createButton">
+         <property name="text">
+          <string>Create Account</string>
+         </property>
+        </widget>
+       </item>
+
+       <item>
+        <widget class="QPushButton" name="loginButton">
+         <property name="text">
+          <string>Log In</string>
+         </property>
+        </widget>
+       </item>
+
+      </layout>
+     </widget>
+    </item>
+
+    <item>
+     <widget class="QWidget" name="accountPanel">
+      <layout class="QVBoxLayout" name="accountPanelLayout">
+
+       <item>
+        <widget class="QLabel" name="balanceLabel">
+         <property name="text">
+          <string>Checking: $0.00</string>
+         </property>
+        </widget>
+       </item>
+
+       <item>
+        <widget class="QLabel" name="savingsLabel">
+         <property name="text">
+          <string>Savings: $0.00</string>
+         </property>
+        </widget>
+       </item>
+
+       <item>
+        <widget class="QLineEdit" name="amountInput">
+         <property name="placeholderText">
+          <string>Amount in dollars</string>
+         </property>
+        </widget>
+       </item>
+
+       <item>
+        <widget class="QPushButton" name="depositButton">
+         <property name="text">
+          <string>Deposit to Checking</string>
+         </property>
+        </widget>
+       </item>
+
+       <item>
+        <widget class="QPushButton" name="withdrawButton">
+         <property name="text">
+          <string>Withdraw from Checking</string>
+         </property>
+        </widget>
+       </item>
+
+       <item>
+        <widget class="QPushButton" name="savingsButton">
+         <property name="text">
+          <string>Transfer to Savings</string>
+         </property>
+        </widget>
+       </item>
+
+       <item>
+        <widget class="QPushButton" name="checkingButton">
+         <property name="text">
+          <string>Transfer to Checking</string>
+         </property>
+        </widget>
+       </item>
+
+       <item>
+        <widget class="QLabel" name="historyLabel">
+         <property name="text">
+          <string>Transaction History</string>
+         </property>
+        </widget>
+       </item>
+
+       <item>
+        <widget class="QListWidget" name="historyList"/>
+       </item>
+
+       <item>
+        <widget class="QPushButton" name="logoutButton">
+         <property name="text">
+          <string>Log Out</string>
+         </property>
+        </widget>
+       </item>
+
+      </layout>
+     </widget>
+    </item>
+
+    <item>
+     <widget class="QLabel" name="statusLabel">
+      <property name="text">
+       <string>Please log in.</string>
+      </property>
+     </widget>
+    </item>
+
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
